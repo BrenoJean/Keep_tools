@@ -1,0 +1,119 @@
+:root {
+  font-family:
+    "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: light;
+  --bg-page: #ececec;
+  --bg-page-deep: #dcdcdc;
+  --surface-elevated: rgba(255, 255, 255, 0.9);
+  --surface-panel: rgba(255, 255, 255, 0.94);
+  --surface-muted: rgba(244, 244, 244, 0.96);
+  --border-soft: rgba(17, 17, 17, 0.1);
+  --border-strong: rgba(17, 17, 17, 0.22);
+  --text-strong: #161616;
+  --text-muted: #4d4d4d;
+  --text-subtle: #747474;
+  --brand-primary: #1e1e1e;
+  --brand-secondary: #5a5a5a;
+  --brand-strong: #111111;
+  --shadow-soft: 0 18px 36px rgba(17, 17, 17, 0.08);
+  --shadow-premium: 0 30px 70px rgba(17, 17, 17, 0.12);
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.72), transparent 24%),
+    radial-gradient(circle at bottom right, rgba(0, 0, 0, 0.06), transparent 24%),
+    linear-gradient(180deg, var(--bg-page) 0%, var(--bg-page-deep) 100%);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-page: #111111;
+  --bg-page-deep: #1b1b1b;
+  --surface-elevated: rgba(28, 28, 28, 0.92);
+  --surface-panel: rgba(34, 34, 34, 0.96);
+  --surface-muted: rgba(42, 42, 42, 0.98);
+  --border-soft: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --text-strong: #f3f3f3;
+  --text-muted: #c3c3c3;
+  --text-subtle: #9b9b9b;
+  --brand-primary: #f3f3f3;
+  --brand-secondary: #bdbdbd;
+  --brand-strong: #ffffff;
+  --shadow-soft: 0 18px 36px rgba(0, 0, 0, 0.28);
+  --shadow-premium: 0 30px 70px rgba(0, 0, 0, 0.34);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: var(--text-muted);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.22), transparent 85%);
+  opacity: 0.18;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  position: relative;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+strong {
+  color: var(--text-strong);
+}
+
+p {
+  margin: 0;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid rgba(128, 128, 128, 0.45);
+  outline-offset: 3px;
+}
